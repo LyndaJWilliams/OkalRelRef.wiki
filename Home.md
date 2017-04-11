@@ -1,0 +1,1 @@
+Welcome to the OkalRelRef wiki! This experimental site will ultimately become the repository for reference material about a fictional universe founded by the 10-novel Okal Rel Saga of author Lynda Williams. As Lynda also teaches webdev it is simultaneously a low-stakes playground for using github.
